@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <DesignatorDef>
+    <defName>LEDWallLight</defName>
+    <designatorClass>LEDWallLight.Designator_LEDWallLight</designatorClass>
+    <label>LED strip wall light</label>
+    <description>A thin, wall-mounted LED lighting strip that can be extended along walls to provide continuous illumination. Its housing inherits the color of its construction material, while its emitted light can be customized independently.\n\nEach segment consumes 0.1 W of power and provides 50% of the illumination of a standard wall lamp.</description>
+    <icon>Things/Buildings/LEDWallLight/LEDWallLight_MenuIcon</icon>
+    <hotKey>Misc11</hotKey>
+    <designationCategory>Power</designationCategory>
+    <uiOrder>2990</uiOrder>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <thingDef>LEDWallLight</thingDef>
+  </DesignatorDef>
+
+</Defs>

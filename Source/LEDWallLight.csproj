@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>LEDWallLight</RootNamespace>
+    <AssemblyName>LEDWallLight</AssemblyName>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <NoWarn>MSB3270</NoWarn>
+    <Version>1.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0</InformationalVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RimVersion Condition="'$(RimVersion)' == ''">1.7</RimVersion>
+    <ModRoot>..\</ModRoot>
+    <ReferenceAssemblies>ReferenceAssemblies\$(RimVersion)</ReferenceAssemblies>
+    <OutputPath>$(ModRoot)Assemblies\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(ReferenceAssemblies)\*.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="..\..\..\Waylith.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <Target Name="CheckReferenceAssemblies" BeforeTargets="CoreCompile">
+    <Error Condition="!Exists('$(ReferenceAssemblies)\Assembly-CSharp.dll')"
+      Text="Source\ReferenceAssemblies\$(RimVersion) is missing or empty. Copy that game version's managed DLLs into it before building." />
+  </Target>
+</Project>

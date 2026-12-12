@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase" Name="LEDWallLightBase" Abstract="True">
+    <thingClass>Building_LEDWallLight</thingClass>
+    <category>Building</category>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>Standable</passability>
+    <terrainAffordanceNeeded IsNull="True" />
+    <pathCost>0</pathCost>
+    <fillPercent>0.05</fillPercent>
+    <drawerType>MapMeshOnly</drawerType>
+    <rotatable>true</rotatable>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <overrideMinifiedRot>North</overrideMinifiedRot>
+    <minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+      <supportsWallAttachments>true</supportsWallAttachments>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+    <statBases>
+      <MaxHitPoints>35</MaxHitPoints>
+      <WorkToBuild>100</WorkToBuild>
+      <Mass>1</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>0.1</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(214,148,94,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+        <darklightToggle>true</darklightToggle>
+      </li>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_LEDWallLight</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <designationCategory>Power</designationCategory>
+    <uiOrder>2990</uiOrder>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <designationHotKey>Misc11</designationHotKey>
+    <constructEffect>ConstructMetal</constructEffect>
+  </ThingDef>
+
+  <ThingDef ParentName="LEDWallLightBase">
+    <defName>LEDWallLight</defName>
+    <label>LED strip wall light</label>
+    <description>A thin, wall-mounted LED lighting strip that can be extended along walls to provide continuous illumination. Its housing inherits the color of its construction material, while its emitted light can be customized independently.\n\nEach segment consumes 0.1 W of power and provides 50% of the illumination of a standard wall lamp.</description>
+    <graphicData>
+      <texPath>Things/Buildings/LEDWallLight/LEDWallLight_straight_h</texPath>
+      <graphicClass>LEDWallLight.Graphic_LEDStrip</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
+      <drawOffsetWest>(-0.9,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.9,0,0)</drawOffsetEast>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Buildings/LEDWallLight/LEDWallLight_MenuIcon</uiIconPath>
+    <costStuffCount>1</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+      <li>Stony</li>
+    </stuffCategories>
+  </ThingDef>
+
+</Defs>

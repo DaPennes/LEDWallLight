@@ -1,0 +1,12 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.sourcelink.json
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\1.7\Assemblies\LEDWallLight.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\1.7\Assemblies\LEDWallLight.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Source\obj\Debug\LEDWallLight.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Assemblies\LEDWallLight.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\LEDWallLight\Assemblies\LEDWallLight.pdb

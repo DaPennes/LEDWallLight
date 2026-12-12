@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <LEDStripWallLight>LED Strip Wall Light</LEDStripWallLight>
+  <LEDStripWallLightDesc>A thin, wall-mounted LED lighting strip that can be extended along walls to provide continuous illumination. Its housing inherits the color of its construction material, while its emitted light can be customized independently.\n\nEach segment consumes 0.1 W of power and provides 50% of the illumination of a standard wall lamp.</LEDStripWallLightDesc>
+  <MustPlaceOnWall>Must be placed on a wall.</MustPlaceOnWall>
+  <SpaceAlreadyOccupied>Space already occupied by an LED strip.</SpaceAlreadyOccupied>
+
+</LanguageData>

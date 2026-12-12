@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+  <name>LED Wall Light</name>
+  <author>User</author>
+  <packageId>LEDWallLight</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>A lightweight LED strip wall light that can be placed along walls like electrical conduits. Provides inexpensive, low-power lighting for hallways and interior spaces. Fixture color inherits from construction material; emitted light color is independently configurable.</description>
+  <url></url>
+</ModMetaData>
